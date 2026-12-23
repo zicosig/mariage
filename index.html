@@ -180,7 +180,7 @@ compte();setInterval(compte,1000);
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting)e.target.classList.add('la')}),{threshold:.15});
 document.querySelectorAll('.vu').forEach(e=>io.observe(e));
 // Adresse de l'application Google qui enregistre les réponses
-const URL_REPONSES='';
+const URL_REPONSES='https://script.google.com/macros/s/AKfycbzqyNxgrMU_uZPrbuhxYZE1FMK3pPHGQVJBe0l-9-P1TbZdryDbYUumNoxytpdzBsoN/exec';
 if(URL_REPONSES){
   document.getElementById('rsvp').hidden=false;
   const f=document.getElementById('form'),r=document.getElementById('retour'),btn=f.querySelector('button');
